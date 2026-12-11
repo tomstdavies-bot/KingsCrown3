@@ -1,0 +1,12 @@
+name: KingsCrown
+version: '2.0'
+main: me.kingscrown.KingsCrownPlugin
+api-version: '1.21'
+commands:
+  kingscrown:
+    description: Give or unequip the King's Crown
+    usage: /kingscrown <give|unequip> <player>
+permissions:
+  kingscrown.admin:
+    description: Use /kingscrown
+    default: op
