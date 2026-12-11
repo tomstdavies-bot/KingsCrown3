@@ -13,14 +13,18 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - name: Unzip source
-        run: unzip -o KingsCrown-source.zip
+      - name: Arrange files
+        run: |
+          ls -la
+          mkdir -p src/main/java/me/kingscrown src/main/resources
+          cp KingsCrownPlugin.java src/main/java/me/kingscrown/
+          cp plugin.yml config.yml src/main/resources/
       - name: Build
-        run: mvn -B -f KingsCrown/pom.xml package
+        run: mvn -B package
       - name: Check plugin.yml is inside
-        run: unzip -l KingsCrown/target/KingsCrown.jar | grep plugin.yml
+        run: unzip -l target/KingsCrown.jar | grep plugin.yml
       - name: Upload jar
         uses: actions/upload-artifact@v4
         with:
           name: KingsCrown
-          path: KingsCrown/target/KingsCrown.jar
+          path: target/KingsCrown.jar
