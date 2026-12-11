@@ -1,0 +1,17 @@
+name: KingsCrown
+version: ${project.version}
+main: me.kingscrown.KingsCrownPlugin
+api-version: '1.21'
+description: A craftable, unbreakable King's Crown that grants Strength I, Speed II and Fire Resistance while worn.
+commands:
+  kingscrown:
+    description: Give yourself or another player the King's Crown.
+    usage: /kingscrown give [player]
+    aliases: [crown]
+permissions:
+  kingscrown.give:
+    description: Allows /kingscrown give
+    default: op
+  kingscrown.craft:
+    description: Allows crafting the King's Crown
+    default: true

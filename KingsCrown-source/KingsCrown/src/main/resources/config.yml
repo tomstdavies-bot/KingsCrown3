@@ -1,0 +1,48 @@
+# King's Crown configuration
+
+# Show the crafting recipe? (set to false if you only want to hand the crown out with /kingscrown give)
+craft-enabled: true
+
+# Item model used to make the crown LOOK like the Strength SMP crown.
+# Leave empty ("") for a plain golden helmet. If you use a resource pack with a
+# custom crown model, put its item model id here, e.g. "strength:crown".
+item-model: ""
+
+# Display name (supports & colour codes)
+display-name: "&6&lKing's Crown"
+
+# Once the crown is on your head it can't be taken off from the inventory
+# (clicking, shift-click, number keys, drop key). Use /kingscrown remove <player> to take it off.
+lock-on-head: true
+
+# Stop the crown from being put into ender chests (clicking, shift-click, number keys, dragging).
+# Note: this can't remove a crown that is already inside an ender chest.
+block-ender-chests: true
+
+# When a player kills the wearer, the crown is put straight on the killer's head.
+# - If the killer already wears a crown, it goes into their inventory.
+# - If their inventory is full, it drops on the ground at their feet.
+# - A different helmet the killer was wearing is moved to their inventory (or dropped if full).
+transfer-to-killer: true
+
+# If the wearer dies to something else (mob, fall, lava...) or transfer-to-killer is off,
+# keep the crown for them (it is returned on respawn instead of dropping).
+# Set to false to let the crown drop on death. Only matters when lock-on-head is true.
+keep-on-death: true
+
+# Yellow glowing outline while the crown is worn (visible through walls, like the Glowing effect).
+# The wearer is moved into a yellow team on the main scoreboard while wearing it, then put
+# back on their previous team afterwards. If another plugin manages teams/name colours, set
+# this to false to avoid clashing.
+yellow-glow: true
+
+# Extra hearts while worn (5 = +5 hearts = +10 max health). Set to 0 to disable.
+# Applied as an item attribute, so it stacks with Health Boost and other bonuses.
+# Note: crowns created before changing this keep their old value; give a new one.
+bonus-hearts: 5
+
+# Effect levels. Amplifier 0 = level I, 1 = level II, etc.
+effects:
+  strength: 0       # Strength I
+  speed: 1          # Speed II
+  fire-resistance: 0  # Fire Resistance I
